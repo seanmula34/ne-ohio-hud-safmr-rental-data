@@ -1,0 +1,220 @@
+{
+  "updated": "2026-12-01",
+  "source": "HUD FY2026 SAFMR + Circle One Property Management (9% flat fee, $0 while vacant, 0% in-house Better Built Ohio maintenance markup)",
+  "tools": {
+    "rental_grader": "https://circleonepm.com/rental-grader/",
+    "section8_lookup": "https://circleonepm.com/section-8-rent-limits-ohio/",
+    "rehab_quotes": "https://betterbuiltohio.com/quote/",
+    "investor_financing": "https://betterbuiltohio.com/financing/",
+    "landlord_insurance": "https://www.goldfrontinsurance.com/"
+  },
+  "zips": [
+    {
+      "zip": "44102",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "820",
+      "br1": "940",
+      "br2": "1130",
+      "br3": "1450",
+      "br4": "1550"
+    },
+    {
+      "zip": "44103",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "780",
+      "br1": "890",
+      "br2": "1070",
+      "br3": "1380",
+      "br4": "1470"
+    },
+    {
+      "zip": "44104",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "720",
+      "br1": "810",
+      "br2": "980",
+      "br3": "1260",
+      "br4": "1350"
+    },
+    {
+      "zip": "44105",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "780",
+      "br1": "890",
+      "br2": "1070",
+      "br3": "1380",
+      "br4": "1470"
+    },
+    {
+      "zip": "44108",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "850",
+      "br1": "960",
+      "br2": "1160",
+      "br3": "1490",
+      "br4": "1600"
+    },
+    {
+      "zip": "44110",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "800",
+      "br1": "910",
+      "br2": "1100",
+      "br3": "1420",
+      "br4": "1510"
+    },
+    {
+      "zip": "44111",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "860",
+      "br1": "980",
+      "br2": "1180",
+      "br3": "1520",
+      "br4": "1620"
+    },
+    {
+      "zip": "44120",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "880",
+      "br1": "1000",
+      "br2": "1210",
+      "br3": "1560",
+      "br4": "1660"
+    },
+    {
+      "zip": "44128",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "910",
+      "br1": "1030",
+      "br2": "1250",
+      "br3": "1610",
+      "br4": "1720"
+    },
+    {
+      "zip": "44137",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "1170",
+      "br1": "1330",
+      "br2": "1610",
+      "br3": "2070",
+      "br4": "2220"
+    },
+    {
+      "zip": "44146",
+      "area": "Cleveland, OH HUD Metro FMR Area",
+      "br0": "900",
+      "br1": "1030",
+      "br2": "1240",
+      "br3": "1600",
+      "br4": "1710"
+    },
+    {
+      "zip": "44305",
+      "area": "Akron, OH MSA",
+      "br0": "910",
+      "br1": "990",
+      "br2": "1270",
+      "br3": "1550",
+      "br4": "1680"
+    },
+    {
+      "zip": "44306",
+      "area": "Akron, OH MSA",
+      "br0": "840",
+      "br1": "920",
+      "br2": "1180",
+      "br3": "1440",
+      "br4": "1560"
+    },
+    {
+      "zip": "44310",
+      "area": "Akron, OH MSA",
+      "br0": "830",
+      "br1": "910",
+      "br2": "1170",
+      "br3": "1430",
+      "br4": "1550"
+    },
+    {
+      "zip": "44311",
+      "area": "Akron, OH MSA",
+      "br0": "760",
+      "br1": "830",
+      "br2": "1070",
+      "br3": "1310",
+      "br4": "1420"
+    },
+    {
+      "zip": "44314",
+      "area": "Akron, OH MSA",
+      "br0": "810",
+      "br1": "890",
+      "br2": "1140",
+      "br3": "1390",
+      "br4": "1510"
+    },
+    {
+      "zip": "44319",
+      "area": "Akron, OH MSA",
+      "br0": "960",
+      "br1": "1040",
+      "br2": "1340",
+      "br3": "1640",
+      "br4": "1780"
+    },
+    {
+      "zip": "44320",
+      "area": "Akron, OH MSA",
+      "br0": "820",
+      "br1": "890",
+      "br2": "1150",
+      "br3": "1400",
+      "br4": "1520"
+    },
+    {
+      "zip": "44703",
+      "area": "Canton-Massillon, OH MSA",
+      "br0": "710",
+      "br1": "800",
+      "br2": "1030",
+      "br3": "1300",
+      "br4": "1380"
+    },
+    {
+      "zip": "44704",
+      "area": "Canton-Massillon, OH MSA",
+      "br0": "730",
+      "br1": "830",
+      "br2": "1060",
+      "br3": "1340",
+      "br4": "1420"
+    },
+    {
+      "zip": "44705",
+      "area": "Canton-Massillon, OH MSA",
+      "br0": "760",
+      "br1": "860",
+      "br2": "1100",
+      "br3": "1390",
+      "br4": "1470"
+    },
+    {
+      "zip": "44707",
+      "area": "Canton-Massillon, OH MSA",
+      "br0": "700",
+      "br1": "790",
+      "br2": "1020",
+      "br3": "1290",
+      "br4": "1360"
+    },
+    {
+      "zip": "44709",
+      "area": "Canton-Massillon, OH MSA",
+      "br0": "710",
+      "br1": "800",
+      "br2": "1030",
+      "br3": "1300",
+      "br4": "1380"
+    }
+  ]
+}
