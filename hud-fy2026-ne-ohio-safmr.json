@@ -5,8 +5,10 @@
     "rental_grader": "https://circleonepm.com/rental-grader/",
     "section8_lookup": "https://circleonepm.com/section-8-rent-limits-ohio/",
     "rehab_quotes": "https://betterbuiltohio.com/quote/",
+    "showroom_3d": "https://betterbuiltohio.com/showroom/?tour=showroom",
+    "electric_quote": "https://betterbuiltohio.com/electric-quote/",
     "investor_financing": "https://betterbuiltohio.com/financing/",
-    "landlord_insurance": "https://www.goldfrontinsurance.com/"
+    "landlord_insurance": "https://betterbuiltohio.com/insurance-quote/"
   },
   "zips": [
     {
