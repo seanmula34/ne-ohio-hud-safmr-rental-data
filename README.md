@@ -14,7 +14,7 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 ## Files Included
 - [`hud-fy2026-ne-ohio-safmr.csv`](./hud-fy2026-ne-ohio-safmr.csv) — Clean CSV of 23 Summit, Cuyahoga & Stark ZIP codes (`br0..br4` + 9% net math)
 - [`hud-fy2026-ne-ohio-safmr.json`](./hud-fy2026-ne-ohio-safmr.json) — Machine-readable JSON dataset
-- [`DAILY-MARKET-PULSE.md`](./DAILY-MARKET-PULSE.md) — Automated daily ZIP spotlight (updated `2026-12-01`)
+- [`DAILY-MARKET-PULSE.md`](./DAILY-MARKET-PULSE.md) — Automated daily ZIP spotlight (updated `2026-12-02`)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
