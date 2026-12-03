@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-03` — [ZIP 44705 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44705-2026-12/)
 - `2026-12-02` — [ZIP 44704 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44704-2026-12/)
 - `2026-11-30` — [Ohio Fix & Flip, BRRRR & 30-Year DSCR Rental Loans (Rhino Capital + Circle One PM)](https://circleonepm.com/ohio-fix-and-flip-dscr-rental-financing-rhino-capital/)
 - `2026-11-30` — [2026 Northeast Ohio Rental Turn & Section 8 Benchmark Index (Summit, Cuyahoga & Stark)](https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/)
 - `2026-11-29` — [Case Study: 800 Beardsley St, Akron — Open Joists to White Shaker Kitchen & AMHA Turn](https://circleonepm.com/case-study-akron-shaker-kitchen-ceiling-turn/)
 - `2026-11-29` — [Case Study: 12449 Cleveland Ave NW — Gutted Kitchen Rebuild Without Contractor Markups](https://circleonepm.com/case-study-uniontown-kitchen-demo-turnkey/)
-- `2026-11-29` — [Case Study: 2772 E 128th St, Cleveland — Failed Ceiling Bath Turn & CMHA Rent Ready](https://circleonepm.com/case-study-cleveland-bath-rehab-section-8/)
+- `2026-12-03` — [2026 Akron & Wayne County Ohio SAFMR vs Open-Market Rent Guide](https://betterbuiltohio.com/2026/12/03/2026-akron-wayne-county-ohio-safmr-vs-open-market-rent-guide-20261203/)
 - `2026-12-02` — [Northeast Ohio Neighborhood Underwriting Guide 2026](https://betterbuiltohio.com/2026/12/02/northeast-ohio-neighborhood-underwriting-guide-2026-20261202/)
-- `2026-12-02` — [Is this 90A breaker ok in the condominium next to mine? I have a 60A](https://betterbuiltohio.com/2026/12/02/is-this-90a-breaker-ok-in-the-condominium-next-to-mine-i-have-a-60a/)
-- `2026-12-02` — [Do I need two hot lines for a 30 amp RV inlet receptacle?](https://betterbuiltohio.com/2026/12/02/do-i-need-two-hot-lines-for-a-30-amp-rv-inlet-receptacle/)
-- `2026-12-02` — [House property loss adjustment with carry forward loss from previous year](https://betterbuiltohio.com/2026/12/02/house-property-loss-adjustment-with-carry-forward-loss-from-previous-year/)
+- `2026-12-02` — [What You Need to Know About Building Permits in Cleveland Heights](https://betterbuiltohio.com/2026/12/02/what-you-need-to-know-about-building-permits-in-cleveland-heights/)
+- `2026-12-02` — [New Cleveland tool helps renters see if a home is lead safe](https://betterbuiltohio.com/2026/12/02/new-cleveland-tool-helps-renters-see-if-a-home-is-lead-safe/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
