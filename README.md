@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-05` — [ZIP 44709 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44709-2026-12/)
 - `2026-12-04` — [ZIP 44707 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44707-2026-12/)
 - `2026-12-03` — [ZIP 44705 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44705-2026-12/)
 - `2026-12-02` — [ZIP 44704 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44704-2026-12/)
 - `2026-11-30` — [Ohio Fix & Flip, BRRRR & 30-Year DSCR Rental Loans (Rhino Capital + Circle One PM)](https://circleonepm.com/ohio-fix-and-flip-dscr-rental-financing-rhino-capital/)
 - `2026-11-30` — [2026 Northeast Ohio Rental Turn & Section 8 Benchmark Index (Summit, Cuyahoga & Stark)](https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/)
-- `2026-11-29` — [Case Study: 800 Beardsley St, Akron — Open Joists to White Shaker Kitchen & AMHA Turn](https://circleonepm.com/case-study-akron-shaker-kitchen-ceiling-turn/)
-- `2026-12-04` — [Got a 30-Day Non-Renewal Notice Over Your Roof or Electrical Panel? | Akron & Cleveland, OH](https://betterbuiltohio.com/2026/12/04/got-a-30-day-non-renewal-notice-over-your-roof-or-electrical-panel-akron-cleveland-oh/)
-- `2026-12-04` — [Level 2 EV Charger Install in Cleveland & Akron — What Your Panel Needs](https://betterbuiltohio.com/2026/12/04/level-2-ev-charger-install-in-cleveland-akron-what-your-panel-needs/)
-- `2026-12-04` — [Prevent $15,000 Burst Pipes in Vacant Ohio Rentals This Winter](https://betterbuiltohio.com/2026/12/04/prevent-15000-burst-pipes-in-vacant-ohio-rentals-this-winter/)
-- `2026-12-04` — [The Hidden Rehab Draw Trap That Stalls Flips (Ask Your Lender This) | Akron & Cleveland, OH](https://betterbuiltohio.com/2026/12/04/the-hidden-rehab-draw-trap-that-stalls-flips-ask-your-lender-this-akron-cleveland-oh/)
+- `2026-12-05` — [General Liability & Workers Comp Mistakes That Cost Ohio Contractors Bids](https://betterbuiltohio.com/2026/12/05/general-liability-workers-comp-mistakes-that-cost-ohio-contractors-bids/)
+- `2026-12-05` — [Found Knob-and-Tube Wiring in a 1920s Cleveland Home? Watch This](https://betterbuiltohio.com/2026/12/05/found-knob-and-tube-wiring-in-a-1920s-cleveland-home-watch-this/)
+- `2026-12-05` — [Trashed Rental Unit to Clean Rent-Ready in 10 Days (Akron OH)](https://betterbuiltohio.com/2026/12/05/trashed-rental-unit-to-clean-rent-ready-in-10-days-akron-oh/)
+- `2026-12-05` — [Why Experienced Investors Close Every Flip & Rental Inside an LLC | Akron & Cleveland, OH](https://betterbuiltohio.com/2026/12/05/why-experienced-investors-close-every-flip-rental-inside-an-llc-akron-cleveland-oh/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
