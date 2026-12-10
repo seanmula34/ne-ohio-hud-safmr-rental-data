@@ -13,12 +13,12 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-10` — [ZIP 44108 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44108-2026-12/)
 - `2026-12-09` — [ZIP 44105 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44105-2026-12/)
 - `2026-12-08` — [ZIP 44104 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44104-2026-12/)
 - `2026-12-07` — [ZIP 44103 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44103-2026-12/)
 - `2026-12-06` — [ZIP 44102 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44102-2026-12/)
 - `2026-12-05` — [ZIP 44709 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44709-2026-12/)
-- `2026-12-04` — [ZIP 44707 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44707-2026-12/)
 - `2026-12-08` — [ACV vs Replacement Cost: The One Box That Costs Landlords $40,000 | Akron & Cleveland, OH](https://betterbuiltohio.com/2026/12/08/acv-vs-replacement-cost-the-one-box-that-costs-landlords-40000-akron-cleveland-oh/)
 - `2026-12-08` — [Text 1 Photo of Your Breaker Panel for an Instant Quote (Ohio)](https://betterbuiltohio.com/2026/12/08/text-1-photo-of-your-breaker-panel-for-an-instant-quote-ohio/)
 - `2026-12-08` — [Passing CMHA & AMHA Section 8 Inspection on the First Try in Ohio](https://betterbuiltohio.com/2026/12/08/passing-cmha-amha-section-8-inspection-on-the-first-try-in-ohio/)
