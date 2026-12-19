@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-19` — [Akron 44310 Landlord & Section 8 Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44310-2026-12/)
 - `2026-12-18` — [Real Estate Insights for Akron, OH 44306: 2026 HUD SAFMR Analysis](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44306-2026-12/)
 - `2026-12-17` — [Northeast Ohio Landlord & Section 8 Analysis for 44305 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44305-2026-12/)
 - `2026-12-16` — [Cleveland 44146 Section 8 Market Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44146-2026-12/)
 - `2026-12-15` — [Cleveland, OH 44137 Landlord & Section 8 Analysis | FY2026 Insights](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44137-2026-12/)
 - `2026-12-12` — [Cleveland Section 8 (CMHA) & Lead-Safe Landlord Guide (2026)](https://circleonepm.com/cleveland-section-8-landlord-guide/)
-- `2026-12-10` — [ZIP 44108 Section 8 Rent Limits & Net Cash Flow Guide (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44108-2026-12/)
-- `2026-12-18` — [No-Seasoning BRRRR Cash-Out Refinance in Ohio (2026)](https://betterbuiltohio.com/2026/12/18/no-seasoning-brrrr-cash-out-refinance-in-ohio-2026-pull-75-arv-out-without-tax-returns/)
-- `2026-12-18` — [2026 Kitchen & Bath Remodel Costs in Akron, Cleveland & Canton](https://betterbuiltohio.com/2026/12/18/2026-kitchen-bath-remodel-costs-in-akron-cleveland-canton-ohio/)
-- `2026-12-18` — [Cleveland Property Management & CMHA Section 8 Playbook](https://betterbuiltohio.com/2026/12/18/cleveland-property-management-cmha-section-8-playbook-lead-safe-clearance-to-full-occupancy/)
-- `2026-12-17` — [2026 Ohio Section 8 DSCR Loans & Rental Electrical Compliance](https://betterbuiltohio.com/2026/12/17/ohio-section-8-dscr-loans-rental-electrical-compliance-2026/)
+- `2026-12-19` — [Akron Fix-and-Flip Financing (2026)](https://betterbuiltohio.com/2026/12/19/akron-fix-and-flip-financing-2026-underwriting-kenmore-firestone-park-goodyear-heights-deals/)
+- `2026-12-19` — [Licensed Electrician in Canton & Massillon, OH](https://betterbuiltohio.com/2026/12/19/licensed-electrician-in-canton-massillon-oh-service-masts-panels-rental-safety-audits/)
+- `2026-12-19` — [Why Vacant Ohio Flips Sit 38 Days Longer Without Architectural](https://betterbuiltohio.com/2026/12/19/why-vacant-ohio-flips-sit-38-days-longer-without-architectural/)
+- `2026-12-19` — [ACV vs Replacement Cost](https://betterbuiltohio.com/2026/12/19/acv-vs-replacement-cost/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
