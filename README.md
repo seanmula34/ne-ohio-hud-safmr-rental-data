@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-21` — [Northeast Ohio Landlord & Section 8 Analysis for 44314 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44314-2026-12/)
 - `2026-12-20` — [43911 Akron Housing Analysis for FY2026 Section 8 Landlords](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44311-2026-12/)
 - `2026-12-19` — [Akron 44310 Landlord & Section 8 Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44310-2026-12/)
 - `2026-12-18` — [Real Estate Insights for Akron, OH 44306: 2026 HUD SAFMR Analysis](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44306-2026-12/)
 - `2026-12-17` — [Northeast Ohio Landlord & Section 8 Analysis for 44305 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44305-2026-12/)
 - `2026-12-16` — [Cleveland 44146 Section 8 Market Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44146-2026-12/)
-- `2026-12-15` — [Cleveland, OH 44137 Landlord & Section 8 Analysis | FY2026 Insights](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44137-2026-12/)
-- `2026-12-20` — [Would You Hold or Sell an Older Rental with Substantial Equity?](https://betterbuiltohio.com/2026/12/20/would-you-hold-or-sell-an-older-rental-property-with-substantial-equity-reddi-2026-answer/)
-- `2026-12-20` — [2026 Nationwide Investor Financing Guide for DSCR Loans](https://betterbuiltohio.com/2026/12/20/2026-nationwide-investor-financing-guide-for-dscr-loans/)
-- `2026-12-20` — [Refinanced 3 Small Ohio Rentals Onto One 30-Year DSCR Loan](https://betterbuiltohio.com/2026/12/20/refinanced-3-small-ohio-rentals-onto-one-30-year-dscr-loan-2/)
-- `2026-12-20` — [The 2 AM Maintenance Call Every Self-Managing Landlord Dreads](https://betterbuiltohio.com/2026/12/20/the-2-am-maintenance-call-every-self-managing-landlord-dreads/)
+- `2026-12-21` — [Out-of-State Landlord Guide to Cleveland and Akron Cash Flow](https://betterbuiltohio.com/2026/12/21/out-of-state-landlord-guide-to-cleveland-and-akron-cash-flow/)
+- `2026-12-21` — [Turned a Non-Paying Canton Rental Around Without Losing a Full](https://betterbuiltohio.com/2026/12/21/turned-a-non-paying-canton-rental-around-without-losing-a-full-2/)
+- `2026-12-20` — [Ice Dams on Older NE Ohio Rentals](https://betterbuiltohio.com/2026/12/20/ice-dams-older-ne-ohio-rentals-fix-the-attic/)
+- `2026-12-20` — [Never Order Cabinets Before Seeing This $299 3D Kitchen Layout](https://betterbuiltohio.com/2026/12/20/never-order-cabinets-before-seeing-this-299-3d-kitchen-layout/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
