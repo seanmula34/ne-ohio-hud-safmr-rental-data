@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-22` — [Akron, OH 44319 Section 8 Housing Analysis for FY2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44319-2026-12/)
 - `2026-12-21` — [Northeast Ohio Landlord & Section 8 Analysis for 44314 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44314-2026-12/)
 - `2026-12-20` — [43911 Akron Housing Analysis for FY2026 Section 8 Landlords](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44311-2026-12/)
 - `2026-12-19` — [Akron 44310 Landlord & Section 8 Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44310-2026-12/)
 - `2026-12-18` — [Real Estate Insights for Akron, OH 44306: 2026 HUD SAFMR Analysis](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44306-2026-12/)
 - `2026-12-17` — [Northeast Ohio Landlord & Section 8 Analysis for 44305 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44305-2026-12/)
-- `2026-12-16` — [Cleveland 44146 Section 8 Market Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44146-2026-12/)
-- `2026-12-21` — [Out-of-State Landlord Guide to Cleveland and Akron Cash Flow](https://betterbuiltohio.com/2026/12/21/out-of-state-landlord-guide-to-cleveland-and-akron-cash-flow/)
-- `2026-12-21` — [Turned a Non-Paying Canton Rental Around Without Losing a Full](https://betterbuiltohio.com/2026/12/21/turned-a-non-paying-canton-rental-around-without-losing-a-full-2/)
-- `2026-12-20` — [Ice Dams on Older NE Ohio Rentals](https://betterbuiltohio.com/2026/12/20/ice-dams-older-ne-ohio-rentals-fix-the-attic/)
-- `2026-12-20` — [Never Order Cabinets Before Seeing This $299 3D Kitchen Layout](https://betterbuiltohio.com/2026/12/20/never-order-cabinets-before-seeing-this-299-3d-kitchen-layout/)
+- `2026-12-22` — [Up-Down Duplex Electrical and Kitchen Rehab Math in Northeast](https://betterbuiltohio.com/2026/12/22/up-down-duplex-electrical-and-kitchen-rehab-math-in-northeast-ohio/)
+- `2026-12-21` — [Storm-Damaged Service Mast & Weatherhead Repair in Akron](https://betterbuiltohio.com/2026/12/21/storm-damaged-service-mast-weatherhead-repair-in-akron-and-cleveland-emergency-reconnect-guide/)
+- `2026-12-21` — [Northeast Ohio Basement Waterproofing and Foundation Repair Costs](https://betterbuiltohio.com/2026/12/21/northeast-ohio-basement-waterproofing-foundation-repair-costs-2026/)
+- `2026-12-21` — [Northeast Ohio Furnace Repair](https://betterbuiltohio.com/2026/12/21/brief-hvac-furnace-repair-20261221/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
