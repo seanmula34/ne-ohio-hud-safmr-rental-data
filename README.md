@@ -13,16 +13,16 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - **2026 NE Ohio Turn & Section 8 Benchmark Index:** https://circleonepm.com/ne-ohio-rental-turn-cost-section-8-benchmark-2026/
 
 ## Latest Operator Guides & Case Studies
+- `2026-12-24` — [Canton-Massillon OH 44703 Landlord Analysis for FY2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44703-2026-12/)
 - `2026-12-23` — [Section 8 Landlord Guide for 44320 Akron OH MSA FY2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44320-2026-12/)
 - `2026-12-22` — [Akron, OH 44319 Section 8 Housing Analysis for FY2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44319-2026-12/)
 - `2026-12-21` — [Northeast Ohio Landlord & Section 8 Analysis for 44314 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44314-2026-12/)
 - `2026-12-20` — [43911 Akron Housing Analysis for FY2026 Section 8 Landlords](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44311-2026-12/)
 - `2026-12-19` — [Akron 44310 Landlord & Section 8 Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44310-2026-12/)
-- `2026-12-18` — [Real Estate Insights for Akron, OH 44306: 2026 HUD SAFMR Analysis](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44306-2026-12/)
-- `2026-12-23` — [Avoid Overpaying: Ohio Landlord Insurance Insights for 2026](https://betterbuiltohio.com/2026/12/23/avoid-overpaying-ohio-landlord-insurance-insights-for-2026/)
-- `2026-12-23` — [2026 Summit & Cuyahoga County Sheriff Sale Timeline](https://betterbuiltohio.com/2026/12/23/ohio-sheriff-sale-timeline-2026/)
-- `2026-12-23` — [Ohio Short Sale vs. Foreclosure](https://betterbuiltohio.com/2026/12/23/ohio-short-sale-vs-foreclosure-credit/)
-- `2026-12-23` — [How Licensed Contractor Repair Estimates Lower Bank BPO](https://betterbuiltohio.com/2026/12/23/how-licensed-repair-bids-lower-bank-bpos/)
+- `2026-12-24` — [EV Charger Installation Costs in Akron & Cleveland, Ohio 2026](https://betterbuiltohio.com/2026/12/24/ev-charger-installation-costs-in-akron-cleveland-ohio-2026/)
+- `2026-12-23` — [Ask a Lender, Week 2: Bring Your Hard Money – BiggerPockets](https://betterbuiltohio.com/2026/12/23/ask-a-lender-week-2-bring-your-hard-money-exit-question-biggerpockets-2026-answer/)
+- `2026-12-23` — [Hard Money Due in 30 Days and a Lower Score](https://betterbuiltohio.com/2026/12/23/hard-money-due-in-30-days-and-a-lower-score-your-dscr-exit-options-in-order-b-2026-answer/)
+- `2026-12-23` — [Why Adding a Level 2 EV Charger Trips Old 100-Amp Ohio Panels](https://betterbuiltohio.com/2026/12/23/why-adding-a-level-2-ev-charger-trips-old-100-amp-ohio-panels/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
