@@ -19,10 +19,10 @@ Maintained daily by [**Circle One Property Management**](https://circleonepm.com
 - `2026-12-21` — [Northeast Ohio Landlord & Section 8 Analysis for 44314 (2026)](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44314-2026-12/)
 - `2026-12-20` — [43911 Akron Housing Analysis for FY2026 Section 8 Landlords](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44311-2026-12/)
 - `2026-12-19` — [Akron 44310 Landlord & Section 8 Analysis for 2026](https://circleonepm.com/ne-ohio-section-8-rental-yield-zip-44310-2026-12/)
-- `2026-12-24` — [EV Charger Installation Costs in Akron & Cleveland, Ohio 2026](https://betterbuiltohio.com/2026/12/24/ev-charger-installation-costs-in-akron-cleveland-ohio-2026/)
-- `2026-12-23` — [Ask a Lender, Week 2: Bring Your Hard Money – BiggerPockets](https://betterbuiltohio.com/2026/12/23/ask-a-lender-week-2-bring-your-hard-money-exit-question-biggerpockets-2026-answer/)
-- `2026-12-23` — [Hard Money Due in 30 Days and a Lower Score](https://betterbuiltohio.com/2026/12/23/hard-money-due-in-30-days-and-a-lower-score-your-dscr-exit-options-in-order-b-2026-answer/)
-- `2026-12-23` — [Why Adding a Level 2 EV Charger Trips Old 100-Amp Ohio Panels](https://betterbuiltohio.com/2026/12/23/why-adding-a-level-2-ev-charger-trips-old-100-amp-ohio-panels/)
+- `2026-12-25` — [2026 Kitchen & Bath Remodel Costs in Northeast Ohio](https://betterbuiltohio.com/2026/12/25/2026-kitchen-bath-remodel-costs-in-northeast-ohio/)
+- `2026-12-25` — [The 3 Things Ohio Insurance Inspectors Photograph From the Street](https://betterbuiltohio.com/2026/12/25/the-3-things-ohio-insurance-inspectors-photograph-from-the-street/)
+- `2026-12-25` — [Opening Your Mail to a Surprise Drone Photo of Your Own Roof](https://betterbuiltohio.com/2026/12/25/opening-your-mail-to-a-surprise-drone-photo-of-your-own-roof/)
+- `2026-12-24` — [Non-Conforming Zoning and Unpermitted Units](https://betterbuiltohio.com/2026/12/24/non-conforming-zoning-and-unpermitted-units-what-the-dscr-appraiser-counts-bi-2026-answer/)
 
 ## 23 Core Northeast Ohio ZIPs Summary
 
